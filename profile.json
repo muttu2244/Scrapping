@@ -1,0 +1,56 @@
+{
+  "_readme": [
+    "Prefilled from the resume on file. Fill the empty strings, then run: python build_bookmarklet.py",
+    "Anything left as \"\" is skipped by the script and listed under 'needs you' on the page.",
+    "Experience fields are dropdowns: the script matches by number, so \"20\" picks \"20+ Years\".",
+    "CTC values are in Lakhs (INR) because that is how Indian Greenhouse forms ask.",
+    "workAuthorization / requireSponsorship accept \"yes\" or \"no\".",
+    "If a Greenhouse dropdown has no matching option, the script reports it instead of guessing.",
+    "The resume file input is never touched: browsers block it. You attach the PDF by hand."
+  ],
+
+  "firstName": "Doddabasayya",
+  "lastName": "ShivayogiMath",
+  "preferredName": "Shivayogi",
+  "email": "muttu2244@gmail.com",
+  "phone": "+91-9900455663",
+
+  "country": "India",
+  "city": "Bengaluru",
+  "locationPreference": "Bengaluru",
+  "linkedin": "https://www.linkedin.com/in/shivayogi-math-dc-967a886/",
+  "website": "https://github.com/muttu2244",
+
+  "currentCompany": "Streamline",
+  "currentDesignation": "AI Lead",
+  "totalExperienceYears": "20",
+  "relevantExperienceYears": "20",
+
+  "currentCtcLakhs": "43",
+  "expectedCtcLakhs": "55",
+  "noticePeriodDays": "60",
+
+  "workAuthorization": "yes",
+  "requireSponsorship": "no",
+  "startDate": "After 60 Days",
+
+  "education": {
+    "school": "Other",
+    "degree": "Master's Degree",
+    "discipline": "Computer Science",
+    "startMonth": "Oct",
+    "startYear": "2000",
+    "endMonth": "Dec",
+    "endYear": "2003"
+  },
+
+  "answers": {
+    "didYouKnowCompany": "Yes",
+    "howDidYouKnow": "LinkedIn",
+    "oneWord": "Impact",
+    "whyThisRole": "Suits my profile and work",
+    "additionalInformation": ""
+  },
+
+  "certify": true
+}

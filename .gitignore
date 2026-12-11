@@ -1,0 +1,27 @@
+# generated artefacts — reproducible from the seed, never committed
+data/
+docs/reports/
+*.pdf
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.freebuff
+.cloud-attachements
+
+
